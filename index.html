@@ -181,6 +181,7 @@ main{padding:clamp(20px,3vw,40px) 0 60px}
 .card{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}
 .card img.dthumb{width:100%;height:130px;object-fit:cover;border-radius:10px;display:block;margin-bottom:10px}
 .nth{width:72px;height:54px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:8px}
+.dayimg{width:110px;height:80px;object-fit:cover;border-radius:10px;display:block;margin-bottom:6px}
 .card h3{font-size:17px;margin-bottom:6px}.card p{margin:0;font-size:15px}
 .card .k{font-size:13px;color:var(--ver);font-weight:700}
 table{border-collapse:collapse;width:100%;font-size:15px}
@@ -332,7 +333,7 @@ const DAYS=[
   {t:'16:30',k:'stay',n:'别府酒店 check-in',img:'img/hotel-sekiya.webp',p:'房间带私人温泉，晚上直接在房里泡，不用去大浴场。'},
   {t:'19:00',k:'eat',n:'东洋轩 · 别府鸡肉天妇罗发祥店',img:'img/toriten.webp',jp:'レストラン東洋軒',p:'1926 年创业，大分名物「とり天」就是这家发明的。周末 11:00–22:00 连续营业，每月第 2 个周二休。',l:[['地图',G('レストラン東洋軒 別府')]]}
  ],
- hotel:{n:'SEKIYA RESORT Terrace Midoubaru',img:'img/hotel-sekiya.webp',jp:'别府 · 御堂原温泉',nights:'5/16 – 5/18 · 2 晚',why:'每间房都有私人温泉，两对情侣各泡各的，不用去大浴场；4★，评分 8.8；含停车和迎宾饮品，可免费取消。',dl:[['位置','别府市御堂原，离铁轮温泉街约 10 分钟车程'],['浴场','房间带私人温泉（半露天），1 楼和洋室'],['价格','Agoda 实时价：2 间 × 2 晚 S$1,298.04（含税）']],l:[['预订','https://www.agoda.com/en-us/partners/partnersearch.aspx?site_id=1977059&checkin=2027-05-16&checkout=2027-05-18&NumberOfAdults=4&NumberOfChildren=0&NumberOfRooms=2&childages=&hid=1164645&currency=SGD'],['地图',G('SEKIYA RESORT Terrace Midoubaru')]],alt:'备选：AMANE RESORT SEIKAI（4.5★，评分 9.1，含早餐，2 间 × 2 晚 S$1,413.32）· Hana Beppu（4★，评分 9.1，2 间 × 2 晚 S$1,255.16）。杉乃井 5/16–18 在 Agoda 和 Hopego 上都订满了。'},
+ hotel:{n:'SEKIYA RESORT Terrace Midoubaru',img:'img/hotel-sekiya.webp',jp:'别府 · 御堂原温泉',nights:'5/16 – 5/18 · 2 晚',why:'每间房都有私人温泉，两对情侣各泡各的，不用去大浴场；4★，评分 8.8；含停车和迎宾饮品，可免费取消。',dl:[['位置','别府市御堂原，离铁轮温泉街约 10 分钟车程'],['浴场','房间带私人温泉（半露天），1 楼和洋室'],['价格','Agoda 实时价：2 间 × 2 晚约 ¥161,000（含税）']],l:[['预订','https://www.agoda.com/en-us/partners/partnersearch.aspx?site_id=1977059&checkin=2027-05-16&checkout=2027-05-18&NumberOfAdults=4&NumberOfChildren=0&NumberOfRooms=2&childages=&hid=1164645&currency=SGD'],['地图',G('SEKIYA RESORT Terrace Midoubaru')]],alt:'备选：AMANE RESORT SEIKAI（4.5★，评分 9.1，含早餐，2 间 × 2 晚约 ¥175,300）· Hana Beppu（4★，评分 9.1，2 间 × 2 晚约 ¥155,600）。杉乃井 5/16–18 在 Agoda 和 Hopego 上都订满了。'},
  notes:[{h:'今天的季节亮点',li:['鹤见岳山顶杜鹃比九重早开约两周，5 月 16 日正好卡在花期开头。','山上比别府市区冷 7–8°C，带件薄外套。']},{h:'想加点玩的',li:['由布院观光辻马车：马车绕田园约 50–60 分钟，参考价约 ¥1,800 / 人，只能当天 9:00 起在由布院站旁的旅游服务中心预约。']}]
 },
 {id:'d5',d:'5/17',w:'周一',title:'丛林巴士喂狮子，下午慢下来',route:'别府 → 非洲野生动物园 → 铁轮 → 酒店休息',img:'img/safari.webp',cap:'丛林巴士喂狮子',
@@ -492,7 +493,7 @@ const checklist=`<section class="view" id="v-checklist" role="tabpanel" aria-lab
 </section>`;
 
 const cost=`<section class="view" id="v-cost" role="tabpanel" aria-labelledby="tab-cost" hidden>
- <div class="sec"><h2>预计花费 · 每人 8 天</h2><p class="lead">以下全部按每人平均算（4 人同行，2 间房，费用 4 人分摊）。不含机票（已出票，金额见机票行程单）。汇率约 S$1 = ¥124、S$1 = RM3.23（2026 年 12 月 6 日查）；价格查于 2026 年 12 月 6 日，订房订车时以实时价为准。</p>
+ <div class="sec"><h2>预计花费 · 每人 8 天</h2><p class="lead">以下全部按每人平均算（4 人同行，2 间房，费用 4 人分摊）。不含机票（已出票，金额见机票行程单）。汇率约 ¥100 ≈ RM2.60（2026 年 12 月 6 日查）；价格查于 2026 年 12 月 6 日，订房订车时以实时价为准。</p>
  <figure class="ph" style="margin:0 0 18px"><img src="img/daikanbo.webp" alt="阿苏大观峰"><figcaption>阿苏大观峰 · 外轮山顶</figcaption></figure>
  <div class="grid3">
   <div class="card"><div class="k">人均总计</div><h3>¥185,000 – ¥217,000</h3><p class="meta">约 RM4,800 – RM5,650</p></div>
@@ -500,10 +501,10 @@ const cost=`<section class="view" id="v-cost" role="tabpanel" aria-labelledby="t
   <div class="card"><div class="k">最大头</div><h3>住宿 7 晚</h3><p class="meta">人均约 ¥99,700 – ¥110,200（约 RM2,600 – RM2,870），约一半</p></div>
  </div></div>
  <div class="sec"><h2>住宿 · 2 间房 7 晚（人均）</h2><table class="stack"><thead><tr><th>住宿</th><th>内容</th><th>费用</th></tr></thead><tbody>
- <tr><td class="n">5/13–15 熊本</td><td><img src="img/hotel-candeo-kumamoto.webp" alt="" class="nth" loading="lazy"><b>Candeo Hotels 熊本新市街</b> · 2 间 × 2 晚，Double Room</td><td>人均 ¥13,825（约 RM360；2 间房总价 S$445.86）</td></tr>
+ <tr><td class="n">5/13–15 熊本</td><td><img src="img/hotel-candeo-kumamoto.webp" alt="" class="nth" loading="lazy"><b>Candeo Hotels 熊本新市街</b> · 2 间 × 2 晚，Double Room</td><td>人均 ¥13,825（约 RM360）</td></tr>
  <tr><td class="n">5/15 由布院</td><td><img src="img/hotel-gektoan.webp" alt="" class="nth" loading="lazy"><b>ゆふいん月灯庵</b> · 离屋 2 栋 × 1 晚 1 泊 2 食</td><td>人均 ¥27,850 – ¥38,400（约 RM725 – RM1,000；离屋不含餐 ¥71,400–93,600 + 会席晚餐与早餐约 ¥40,000–60,000，4 人分摊估算）</td></tr>
- <tr><td class="n">5/16–18 别府</td><td><img src="img/hotel-sekiya.webp" alt="" class="nth" loading="lazy"><b>SEKIYA RESORT Terrace Midoubaru</b> · 2 间 × 2 晚，房间带私人温泉</td><td>人均 ¥40,250（约 RM1,050；2 间房总价 S$1,298.04）</td></tr>
- <tr><td class="n">5/18–20 福冈</td><td><img src="img/hotel-candeo-tenjin.webp" alt="" class="nth" loading="lazy"><b>Candeo Hotels 福冈天神</b> · 2 间 × 2 晚，Hollywood Twin</td><td>人均 ¥17,750（约 RM460；2 间房总价 S$572.92）</td></tr>
+ <tr><td class="n">5/16–18 别府</td><td><img src="img/hotel-sekiya.webp" alt="" class="nth" loading="lazy"><b>SEKIYA RESORT Terrace Midoubaru</b> · 2 间 × 2 晚，房间带私人温泉</td><td>人均 ¥40,250（约 RM1,050）</td></tr>
+ <tr><td class="n">5/18–20 福冈</td><td><img src="img/hotel-candeo-tenjin.webp" alt="" class="nth" loading="lazy"><b>Candeo Hotels 福冈天神</b> · 2 间 × 2 晚，Hollywood Twin</td><td>人均 ¥17,750（约 RM460）</td></tr>
  <tr><td class="n"><b>小计</b></td><td></td><td><b>人均 ¥99,700 – ¥110,200（约 RM2,600 – RM2,870）</b></td></tr>
  </tbody></table></div>
  <div class="sec"><h2>交通（人均）</h2><table class="stack"><thead><tr><th>项目</th><th>内容</th><th>费用</th></tr></thead><tbody>
@@ -530,7 +531,7 @@ const cost=`<section class="view" id="v-cost" role="tabpanel" aria-labelledby="t
  <div class="sec"><h2>合计（不含机票）</h2><table class="stack"><thead><tr><th></th><th>每人</th><th>每天（每人）</th></tr></thead><tbody>
  <tr><td class="n"><b>总计</b></td><td><b>¥185,000 – ¥217,000（约 RM4,800 – RM5,650）</b></td><td><b>¥23,100 – ¥27,200（约 RM600 – RM710）</b></td></tr>
  </tbody></table>
- <div class="note warn"><h4>要注意</h4><ul><li>别府酒店已换成 SEKIYA RESORT Terrace Midoubaru（房间带私人温泉），杉乃井 5/16–18 在 Agoda 和 Hopego 上都订满了；备选是 AMANE RESORT SEIKAI 和 Hana Beppu。</li><li>月灯庵周六（5/15）最先满，订 1 泊 2 食、两栋离屋；Agoda 上同旅馆 2 间房 1 晚约 S$774（含税），仅供参考；离屋 1 泊 2 食按上面估算。</li><li>租车、新干线、油费、过路费、餐饮都是估算，订车订房时以实时价为准。</li></ul></div></div>
+ <div class="note warn"><h4>要注意</h4><ul><li>别府酒店已换成 SEKIYA RESORT Terrace Midoubaru（房间带私人温泉），杉乃井 5/16–18 在 Agoda 和 Hopego 上都订满了；备选是 AMANE RESORT SEIKAI 和 Hana Beppu。</li><li>月灯庵周六（5/15）最先满，订 1 泊 2 食、两栋离屋；Agoda 上同旅馆 2 间房 1 晚约 ¥96,000（含税），仅供参考；离屋 1 泊 2 食按上面估算。</li><li>租车、新干线、油费、过路费、餐饮都是估算，订车订房时以实时价为准。</li></ul></div></div>
  <div class="pager"><button data-go="checklist">← 清单</button><button data-go="nocar">无车版 →</button></div>
 </section>`;
 
@@ -539,16 +540,16 @@ const nocar=`<section class="view" id="v-nocar" role="tabpanel" aria-labelledby=
  <figure class="ph" style="margin:0 0 18px"><img src="img/shinkansen.webp" alt="JR 九州新干线"><figcaption>JR 九州新干线 · 博多—熊本</figcaption></figure>
  <div class="note"><h4>先看结论</h4><ul><li>每人交通费约 ¥33,300–35,200（约 RM870–920），和自驾版的 ¥32,700–38,700 差不多；提前 3 天网上买 Sonic 特价票（Hayatoku 3，¥2,950）能降到约 ¥29,900–31,800（约 RM780–830）。</li><li>每人总计约 ¥185,000–213,000（约 RM4,800–5,550），和自驾版的 ¥185,000–217,000 基本一样。</li><li>去不了的地方：九重梦大吊桥（没车到不了，活动费省 ¥500/人）；阿苏的滑翔伞场和大观峰要打车。</li></ul></div></div>
  <div class="sec"><h2>每天怎么走</h2><table class="stack"><thead><tr><th>天</th><th>怎么走</th><th>车费 / 人</th><th>和自驾版的不同</th></tr></thead><tbody>
- <tr><td class="n">D1 5/13</td><td>和自驾版一样：福冈机场 → 博多站 → 新干线到熊本</td><td>¥5,300</td><td>没变</td></tr>
- <tr><td class="n">D2 5/14</td><td>熊本 → 阿苏：JR 特急（约 1 小时 20 分）或普通车（约 1 小时 40 分，换乘一次）；阿苏站打车去滑翔伞场和大观峰，草千里坐巴士；晚上坐火车回熊本</td><td>¥7,100–8,500</td><td>滑翔伞改约 11:00 左右的场次（09:00 的场次赶不上）；当天往返熊本，车程较长</td></tr>
- <tr><td class="n">D3 5/15</td><td>早上坐火车到阿苏站，打车去骑马场；下午九州横断巴士到由布院（约 2.5 小时，需提前订位），或火车经大分（约 2 小时 15 分）</td><td>¥5,000–5,500</td><td>九重梦大吊桥不去，改在巴士上看九重高原；火车约 ¥4,000–4,500，更便宜但要换乘</td></tr>
- <tr><td class="n">D4 5/16</td><td>上午由布院步行不变；下午龟之井巴士 36 路到别府（约 1 小时，每小时一班）；别府缆车坐市内巴士；到酒店打车或巴士</td><td>约 ¥2,300</td><td>金鳞湖、汤之坪不变；别府缆车改坐巴士</td></tr>
- <tr><td class="n">D5 5/17</td><td>别府站西口龟之井巴士直达野生动物园（约 50 分钟）；地狱蒸工房坐巴士去铁轮；晚餐在别府市区</td><td>约 ¥2,600</td><td>动物园班次不多，先查时刻表；可以问车站服务中心买巴士+门票套票</td></tr>
- <tr><td class="n">D6 5/18</td><td>别府 → 博多坐 Sonic 特急（约 2 小时）；博多坐地铁到天神；天神坐西铁特急到柳川（约 50 分钟），撑船后原路回天神</td><td>¥8,560（提前买约 ¥5,130）</td><td>当天火车时间较长；柳川撑船和鳗鱼饭不变</td></tr>
- <tr><td class="n">D7 5/19</td><td>天神/博多坐地铁直通 JR 到筑前前原（约 40 分钟）；前原站坐昭和巴士到海岸（¥200/次）；回程可坐海岸直通巴士到博多/天神</td><td>约 ¥1,700</td><td>海岸的几个点靠巴士，每小时一班，查好回程末班车（约 18:00）；也可以买 Showman 巴士通票（约 ¥1,000）</td></tr>
- <tr><td class="n">D8 5/20</td><td>和自驾版一样：出租车去福冈机场国际线</td><td>¥750</td><td>没变</td></tr>
+ <tr><td class="n"><img src="img/kumamoto-castle.webp" alt="" class="dayimg" loading="lazy">D1 5/13</td><td>和自驾版一样：福冈机场 → 博多站 → 新干线到熊本</td><td>¥5,300</td><td>没变</td></tr>
+ <tr><td class="n"><img src="img/daikanbo.webp" alt="" class="dayimg" loading="lazy">D2 5/14</td><td>熊本 → 阿苏：JR 特急（约 1 小时 20 分）或普通车（约 1 小时 40 分，换乘一次）；阿苏站打车去滑翔伞场和大观峰，草千里坐巴士；晚上坐火车回熊本</td><td>¥7,100–8,500</td><td>滑翔伞改约 11:00 左右的场次（09:00 的场次赶不上）；当天往返熊本，车程较长</td></tr>
+ <tr><td class="n"><img src="img/horse.webp" alt="" class="dayimg" loading="lazy">D3 5/15</td><td>早上坐火车到阿苏站，打车去骑马场；下午九州横断巴士到由布院（约 2.5 小时，需提前订位），或火车经大分（约 2 小时 15 分）</td><td>¥5,000–5,500</td><td>九重梦大吊桥不去，改在巴士上看九重高原；火车约 ¥4,000–4,500，更便宜但要换乘</td></tr>
+ <tr><td class="n"><img src="img/kinrin.webp" alt="" class="dayimg" loading="lazy">D4 5/16</td><td>上午由布院步行不变；下午龟之井巴士 36 路到别府（约 1 小时，每小时一班）；别府缆车坐市内巴士；到酒店打车或巴士</td><td>约 ¥2,300</td><td>金鳞湖、汤之坪不变；别府缆车改坐巴士</td></tr>
+ <tr><td class="n"><img src="img/safari.webp" alt="" class="dayimg" loading="lazy">D5 5/17</td><td>别府站西口龟之井巴士直达野生动物园（约 50 分钟）；地狱蒸工房坐巴士去铁轮；晚餐在别府市区</td><td>约 ¥2,600</td><td>动物园班次不多，先查时刻表；可以问车站服务中心买巴士+门票套票</td></tr>
+ <tr><td class="n"><img src="img/yanagawa.webp" alt="" class="dayimg" loading="lazy">D6 5/18</td><td>别府 → 博多坐 Sonic 特急（约 2 小时）；博多坐地铁到天神；天神坐西铁特急到柳川（约 50 分钟），撑船后原路回天神</td><td>¥8,560（提前买约 ¥5,130）</td><td>当天火车时间较长；柳川撑船和鳗鱼饭不变</td></tr>
+ <tr><td class="n"><img src="img/futamigaura.webp" alt="" class="dayimg" loading="lazy">D7 5/19</td><td>天神/博多坐地铁直通 JR 到筑前前原（约 40 分钟）；前原站坐昭和巴士到海岸（¥200/次）；回程可坐海岸直通巴士到博多/天神</td><td>约 ¥1,700</td><td>海岸的几个点靠巴士，每小时一班，查好回程末班车（约 18:00）；也可以买 Showman 巴士通票（约 ¥1,000）</td></tr>
+ <tr><td class="n"><img src="img/fukuoka-airport.webp" alt="" class="dayimg" loading="lazy">D8 5/20</td><td>和自驾版一样：出租车去福冈机场国际线</td><td>¥750</td><td>没变</td></tr>
  </tbody></table></div>
- <div class="sec"><h2>花费对比 · 每人</h2><p class="lead">住宿、餐饮和自驾版一样，只有交通和活动（九重吊桥）变了。汇率约 S$1 = ¥124、S$1 = RM3.23（2026 年 12 月 6 日查）。</p><table class="stack"><thead><tr><th>项目</th><th>自驾版（每人）</th><th>无车版（每人）</th></tr></thead><tbody>
+ <div class="sec"><h2>花费对比 · 每人</h2><p class="lead">住宿、餐饮和自驾版一样，只有交通和活动（九重吊桥）变了。汇率约 ¥100 ≈ RM2.60（2026 年 12 月 6 日查）。</p><table class="stack"><thead><tr><th>项目</th><th>自驾版（每人）</th><th>无车版（每人）</th></tr></thead><tbody>
  <tr><td class="n">住宿 7 晚</td><td>¥99,700–110,200（约 RM2,600–2,870）</td><td>一样</td></tr>
  <tr><td class="n">交通</td><td>¥32,700–38,700（约 RM850–1,010）</td><td>¥33,300–35,200（约 RM870–920）；提前买 Sonic 特价票约 ¥29,900–31,800（约 RM780–830）</td></tr>
  <tr><td class="n">活动门票</td><td>¥20,200–20,400（约 RM530）</td><td>¥19,700–19,900（约 RM515）——九重吊桥 ¥500 不去</td></tr>
